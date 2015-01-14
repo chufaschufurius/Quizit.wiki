@@ -6,11 +6,15 @@ Idea general de las pantallas y mockup de alguna de ellas.
 * Login
 
   -Con Facebook
+
   -Con Google+
+
   -Con usuario/contraseña de QUIZit
+
 * Sing up.
 
   -Con un usuario y contraseña generados para nuestra app
+
 * Pantalla de inicio para nombre y elección de avatar.
 * Búsqueda de cursos.
 * Temas del curso.
