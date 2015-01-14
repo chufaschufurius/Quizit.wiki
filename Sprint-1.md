@@ -30,9 +30,11 @@ Idea general de las pantallas y mockup de alguna de ellas.
 * Rojos para sucesos negativos(fallos, cursos no aprobados...)
 * Verde para sucesos positivos(aciertos, cursos aprobados...)
 * COLORES PRINCIPALES
-* Azul #58ACFA Sombra #3370a8
-* Naranja #FE9A2E Sombra #c67720
-* Blanco
+  -Azul #58ACFA; Sombra #3370a8
+
+  -Naranja #FE9A2E; Sombra #c67720
+
+  -Blanco
 
 **Tipografía:**
 * Anivers
