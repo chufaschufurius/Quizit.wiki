@@ -21,21 +21,21 @@ Version SDK 1.7
 
 **Permisos:**
 
-->INTERNET: para conectarse con Internet para descargar nuevos contenidos.
+* INTERNET: para conectarse con Internet para descargar nuevos contenidos.
 
-->ACCESS_WIFI__STATE: por si el usuario se va a descargar nuevo contenido y no tiene wifi, avisarle que se usará conectividad de datos.
+* ACCESS_WIFI__STATE: por si el usuario se va a descargar nuevo contenido y no tiene wifi, avisarle que se usará conectividad de datos.
 
-->READ_PHONE_STATE: para saber si le queda poca batería al usuario.
+* READ_PHONE_STATE: para saber si le queda poca batería al usuario.
 
-->WRITE_EXTERNAL_STORAGE: escribir datos
+* WRITE_EXTERNAL_STORAGE: escribir datos
 
-->READ_EXTERNAL_STORAGE: leer datos
+* READ_EXTERNAL_STORAGE: leer datos
 
-->WAKE_LOCK: evitar que la pantalla se ponga en modo 'dormir'.
+* WAKE_LOCK: evitar que la pantalla se ponga en modo 'dormir'.
 
-->VIBRATE: cuando el usuario introduzca una respuesta incorrecta, la aplicación vibrará
+* VIBRATE: cuando el usuario introduzca una respuesta incorrecta, la aplicación vibrará
 
-->COMPRAS INTEGRADAS: comprar nuevos contenidos
+* COMPRAS INTEGRADAS: comprar nuevos contenidos
 
 **Back log del proyecto:**
 [Sprint1-14/01/2015](https://github.com/chufaschufurius/Quizit/wiki/Sprint-1)
