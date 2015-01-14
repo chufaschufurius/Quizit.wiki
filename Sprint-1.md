@@ -57,9 +57,9 @@ Idea general de las pantallas y mockup de alguna de ellas.
 
 **Imágenes propias del equipo:**
 
-  -Badges.
+  * Badges.
 
-  -Avatares.
+  * Avatares.
 
-  -Icono de aplicación.
+  * Icono de aplicación.
 
