@@ -2,7 +2,7 @@ Se ha creado y compartido el proyecto de github entre los integrantes el proyect
 
 Idea general de las pantallas y mockup de alguna de ellas.
 
-**Pantallas: **
+**Pantallas:**
 * Login
   -Con Facebook
   -Con Google+
