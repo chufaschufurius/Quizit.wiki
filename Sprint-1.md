@@ -36,11 +36,18 @@ Idea general de las pantallas y mockup de alguna de ellas.
 
 **Tipografía:**
 * Anivers
+
   -Regular
 * Delicious
+
   -SmallCaps
+
   -Roman
+
   -Italic
+
   -Heavy
+
   -BoldItalic
+
   -Bold
