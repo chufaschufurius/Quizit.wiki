@@ -18,11 +18,11 @@ Idea general de las pantallas y mockup de alguna de ellas.
 * Pantalla de inicio para nombre y elección de avatar.
 * Búsqueda de cursos.
 * Temas del curso.
-* Pantalla de los badges.
-* Pantalla de nuestro avatar.
-* Pantalla de pregunta.
-* Pantalla de aprender.
-* Pantalla de ajustes.
+* Pantalla de los badges (incluyendo uno diferente por nivel).
+* Pantalla de perfil de usuario.
+* Pantalla de pregunta (acertada, fallada, sin responder).
+* Pantalla de aprendizaje.
+* Pantalla de menú de aplicación.
 * POSIBLE: Pantalla de competición contra otros jugadores.
 
 **Diseño de colores:**
@@ -54,3 +54,12 @@ Idea general de las pantallas y mockup de alguna de ellas.
   -BoldItalic
 
   -Bold
+
+*** Imágenes propias del equipo:**
+
+  -Badges.
+
+  -Avatares.
+
+  -Icono de aplicación.
+
