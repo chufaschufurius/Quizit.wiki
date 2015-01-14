@@ -1,25 +1,25 @@
 Se ha creado y compartido el proyecto de github entre los integrantes el proyecto.
 
 Idea general de las pantallas y mockups de algunas.
-Pantallas: 
-*** Login**
+**Pantallas: **
+* Login
   -Con Facebook
   -Con Google+
   -Con usuario/contraseña de QUIZit
-*** Sing up.**
+* Sing up.
   -Con un usuario y contraseña generados para nuestra app
-*** Pantalla de inicio para nombre y elección de avatar.**
-*** Búsqueda de cursos.**
-*** Temas del curso.**
-*** Pantalla de los badges.**
-*** Pantalla de nuestro avatar.**
-*** Pantalla de pregunta.**
-*** Pantalla de aprender.**
-*** Pantalla de ajustes.**
-*** POSIBLE: Pantalla de competición contra otros jugadores.**
+* Pantalla de inicio para nombre y elección de avatar.
+* Búsqueda de cursos.
+* Temas del curso.
+* Pantalla de los badges.
+* Pantalla de nuestro avatar.
+* Pantalla de pregunta.
+* Pantalla de aprender.
+* Pantalla de ajustes.
+* POSIBLE: Pantalla de competición contra otros jugadores.
 
 **Diseño de los colores y de la tipografía:**
-**Paleta de colores: **
+(Paleta de colores:)
 * Rojos para negativas
 * Verde para la positividad
 * COLORES PRINCIPALES
