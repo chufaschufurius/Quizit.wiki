@@ -39,3 +39,5 @@ Version SDK 1.7
 
 **Back log del proyecto:**
 [Sprint1-14/01/2015](https://github.com/chufaschufurius/Quizit/wiki/Sprint-1)
+
+**Presentación sprint 1:** https://prezi.com/lc5uj2hiuxtz/edit/#4_95982358
