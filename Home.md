@@ -38,3 +38,4 @@ Version SDK 1.7
 ->COMPRAS INTEGRADAS: comprar nuevos contenidos
 
 **Back log del proyecto:**
+[Sprint1-14/01/2015](https://github.com/chufaschufurius/Quizit/wiki/Sprint-1)
