@@ -25,7 +25,7 @@ Idea general de las pantallas y mockup de alguna de ellas.
 * Pantalla de ajustes.
 * POSIBLE: Pantalla de competición contra otros jugadores.
 
-**Diseño de los colores y de la tipografía:**
+**Diseño de colores:**
 (Paleta de colores:)
 * Rojos para negativas
 * Verde para la positividad
