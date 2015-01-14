@@ -55,7 +55,7 @@ Idea general de las pantallas y mockup de alguna de ellas.
 
   -Bold
 
-*** Imágenes propias del equipo:**
+**Imágenes propias del equipo:**
 
   -Badges.
 
