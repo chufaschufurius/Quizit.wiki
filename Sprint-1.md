@@ -1,6 +1,7 @@
 Se ha creado y compartido el proyecto de github entre los integrantes el proyecto.
 
-Idea general de las pantallas y mockups de algunas.
+Idea general de las pantallas y mockup de alguna de ellas.
+
 **Pantallas: **
 * Login
   -Con Facebook
