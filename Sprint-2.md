@@ -1,3 +1,5 @@
+Durante la realización de este spring hemos ido modificando los diseños iniciales de la aplicación hasta llegar a lo que tenemos en estos momentos.
+
 # Interfaz
 
 * Initial: Ventana implementada (Ventana que se utiliza como fondo para los framents Login, Regiter y Start).
@@ -16,3 +18,17 @@
 * Drawables: Se ha adaptado cada drawable y dispone de 4 versiones para optimizar el funcionamiento y aligerar la app (hdpi, mdpi, xhdpi, xxhdpi).
 * Custom Buttons: Minimizado el uso de imágenes y mayor agilización en la carga: button_custom_initial.xml - edit_text_bottom.xml - edit_text_top.xml - logo_animation.xml.
 
+# Funcionales
+
+* Logeo: Logeo en la nube con Parse.com añadido.
+* Registro: Registro en la nube con Parse.com añadido.
+
+
+# Animaiones
+
+* 
+* 
+
+# Demostración
+
+* Link del video: 
